@@ -1,0 +1,13 @@
+skenario,concurrency,request,durasi_s,throughput_rps,p50_ms,p95_ms,p99_ms,rata2_ms,error_rate_%
+Flask GET /health,1,100,1.67,59.7,9.9,36.9,258.3,16.3,0.0
+Flask GET /health,10,100,0.74,135.0,70.9,84.3,85.7,69.0,0.0
+Flask GET /health,25,100,0.46,215.1,96.4,156.5,166.3,101.8,0.0
+Flask GET /health,50,100,0.4,252.1,148.7,183.7,197.2,129.8,0.0
+Flask POST /predict-crowd,1,100,1.64,60.9,14.2,28.6,63.1,16.2,0.0
+Flask POST /predict-crowd,10,100,1.21,82.6,110.7,206.4,223.2,115.8,0.0
+Flask POST /predict-crowd,25,100,1.28,78.4,282.4,406.6,413.4,272.1,0.0
+Flask POST /predict-crowd,50,100,1.29,77.4,539.2,657.6,671.0,443.5,0.0
+CI4 GET /api/rekomendasi,1,100,47.55,2.1,496.6,773.8,835.5,475.3,0.0
+CI4 GET /api/rekomendasi,10,100,44.38,2.3,4374.1,6219.2,6289.4,4174.4,0.0
+CI4 GET /api/rekomendasi,25,100,56.29,1.8,12661.2,18269.4,18326.8,11967.8,0.0
+CI4 GET /api/rekomendasi,50,100,60.14,1.7,30001.9,30019.2,30033.0,23541.1,56.0

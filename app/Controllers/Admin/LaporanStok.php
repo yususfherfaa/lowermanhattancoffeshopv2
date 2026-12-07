@@ -12,11 +12,13 @@ class LaporanStok extends BaseController
         $db = \Config\Database::connect();
 
         $produk = $db->table('products')
+            ->where('id_produk LIKE', 'PRDM%')
             ->orderBy('nama', 'ASC')
             ->get()
             ->getResultArray();
 
         $aktivitas = $db->table('data_products')
+            ->where('id_produk LIKE', 'PRDM%')
             ->orderBy('created_at', 'DESC')
             ->get()
             ->getResultArray();
@@ -32,11 +34,13 @@ class LaporanStok extends BaseController
     $db = \Config\Database::connect();
 
     $produk = $db->table('products')
+        ->where('id_produk LIKE', 'PRDM%')
         ->orderBy('nama', 'ASC')
         ->get()
         ->getResultArray();
 
     $aktivitas = $db->table('data_products')
+        ->where('id_produk LIKE', 'PRDM%')
         ->orderBy('created_at', 'DESC')
         ->get()
         ->getResultArray();

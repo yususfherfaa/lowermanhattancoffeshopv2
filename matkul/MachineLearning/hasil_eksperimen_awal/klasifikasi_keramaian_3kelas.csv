@@ -1,0 +1,13 @@
+skema,model,akurasi,f1_makro
+acak 80:20,Baseline mayoritas,0.5265,
+acak 80:20,Baseline modus per jam,0.5863,
+acak 80:20,KNN,0.6704,0.6596
+acak 80:20,Decision Tree,0.6615,0.6665
+acak 80:20,Naive Bayes,0.5885,0.5932
+acak 80:20,Random Forest,0.6593,0.6548
+temporal Jan-Mei/Jun,Baseline mayoritas,0.44,
+temporal Jan-Mei/Jun,Baseline modus per jam,0.7333,
+temporal Jan-Mei/Jun,KNN,0.7253,0.5731
+temporal Jan-Mei/Jun,Decision Tree,0.7147,0.5871
+temporal Jan-Mei/Jun,Naive Bayes,0.7147,0.6526
+temporal Jan-Mei/Jun,Random Forest,0.7253,0.599

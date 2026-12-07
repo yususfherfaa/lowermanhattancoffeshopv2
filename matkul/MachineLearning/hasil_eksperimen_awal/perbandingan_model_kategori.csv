@@ -1,0 +1,11 @@
+skema,model,akurasi,presisi_makro,recall_makro,f1_makro,f1_tertimbang,top3
+acak 80:20,KNN (K=30),0.3536,0.0945,0.1114,0.0907,0.2769,0.8128
+temporal Jan-Mei/Jun,KNN (K=30),0.3604,0.0931,0.1099,0.0856,0.2709,0.8106
+acak 80:20,Decision Tree (depth 6),0.3811,0.0909,0.1112,0.0618,0.2116,0.8371
+temporal Jan-Mei/Jun,Decision Tree (depth 6),0.3865,0.0714,0.1109,0.0636,0.2205,0.8374
+acak 80:20,Naive Bayes (Gaussian),0.381,0.0423,0.1111,0.0613,0.2102,0.8373
+temporal Jan-Mei/Jun,Naive Bayes (Gaussian),0.3879,0.0431,0.1111,0.0621,0.2168,0.8373
+acak 80:20,Random Forest (100),0.3811,0.0856,0.1112,0.0618,0.2116,0.8372
+temporal Jan-Mei/Jun,Random Forest (100),0.3865,0.0714,0.1109,0.0636,0.2205,0.8373
+acak 80:20,Logistic Regression,0.381,0.0423,0.1111,0.0613,0.2102,0.8373
+temporal Jan-Mei/Jun,Logistic Regression,0.3879,0.0431,0.1111,0.0621,0.2168,0.8373

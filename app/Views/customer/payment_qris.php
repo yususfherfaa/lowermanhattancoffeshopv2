@@ -285,6 +285,10 @@ body {
     border: 1px solid #e4dedb;
     border-radius: 20px;
 }
+.qris-frame img {
+    height: min(78vw, 320px);
+    max-height: 320px;
+}
 .qris-frame::before,
 .qris-frame::after {
     z-index: 0;
@@ -297,7 +301,10 @@ body {
 }
 .qris-frame img {
     aspect-ratio: 1;
-    object-fit: contain;
+    object-fit: cover;
+    object-position: center 42%;
+    height: clamp(280px, 70vw, 360px);
+    max-height: 360px;
 }
 .qris-amount {
     margin: 0 0 18px;
@@ -328,6 +335,12 @@ body {
     margin-top: 14px;
     color: #716a66;
     font-size: 0.78rem;
+}
+.qris-frame {
+    overflow: hidden;
+}
+.qris-frame .brand {
+    margin-bottom: 10px;
 }
 </style>
 </head>

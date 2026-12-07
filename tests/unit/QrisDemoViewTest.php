@@ -5,6 +5,16 @@ use CodeIgniter\Test\CIUnitTestCase;
 /** @internal */
 final class QrisDemoViewTest extends CIUnitTestCase
 {
+    protected function setUp(): void
+    {
+        parent::setUp();
+
+        // Helper setting() membaca tabel settings. Pada grup database 'tests'
+        // (SQLite in-memory, prefix db_) tabel itu belum ada, jadi dibuat kosong
+        // agar tes tampilan tidak bergantung pada database aplikasi.
+        db_connect()->query('CREATE TABLE IF NOT EXISTS db_settings (nama TEXT, value TEXT)');
+    }
+
     public function testDemoModeRendersTheDemoImageAndWarning(): void
     {
         $html = view('customer/payment_qris', [

@@ -1,0 +1,11 @@
+skema,model,MAE,RMSE,R2
+acak 80:20,KNN (K=17),6.146,8.182,0.617
+acak 80:20,Decision Tree,6.285,8.542,0.583
+acak 80:20,Random Forest,6.374,8.458,0.591
+acak 80:20,Baseline: rata-rata per jam,7.419,10.092,0.417
+acak 80:20,"Baseline: rata-rata per jam, bulan terakhir latih",10.818,13.544,-0.05
+temporal Jan-Mei/Jun,KNN (K=24),8.722,11.98,0.495
+temporal Jan-Mei/Jun,Decision Tree,9.098,12.702,0.432
+temporal Jan-Mei/Jun,Random Forest,8.807,11.814,0.509
+temporal Jan-Mei/Jun,Baseline: rata-rata per jam,11.928,15.887,0.111
+temporal Jan-Mei/Jun,"Baseline: rata-rata per jam, bulan terakhir latih",8.144,10.943,0.578
